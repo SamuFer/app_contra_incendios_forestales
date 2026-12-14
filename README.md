@@ -1,21 +1,24 @@
-# 🔥 IgnisGuard - Monitoreo e Inteligencia Contra Incendios Forestales (`app_contra_incendios_forestales`)
+# 🔥 IgnisGuard - Monitoreo e Inteligencia Contra Incendios Forestales
 
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=Leaflet&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-Plataforma de visualización, análisis histórico y prevención temprana de incendios forestales desarrollada para la **Cubethon 2026**.
+Plataforma web interactiva diseñada para el monitoreo, prevención y predicción de incendios forestales en entornos rurales o a nivel general de España. Integra visualización histórica mediante mapas de calor, simulación de telemetría IoT de drones patrulla en tiempo real y análisis preventivo basado en variables meteorológicas (Regla de los 30). **Desarrollado en la hackathon --> 1ra version Cubethon 2026 --> de la platarforma de alojamiento web CUBEPATH**.
+
+🔗 **Demo en vivo:** [Ver aplicación en Vercel](https://app-contra-incendios-forestales.vercel.app/)
 
 ---
 
 ## 🚀 Características Principales
 
-* **🗺️ Visor de Mapa de Calor Interactivo:** Generado con Leaflet.js y CARTO Dark Tiles para identificar puntos de calor y nivel de riesgo por Comunidades Autónomas.
-* **📊 Análisis Histórico Comparativo:** Selección de datos por año (2024, 2025, 2026) para detectar recurrencias de incendios y planificar campañas preventivas.
-* **🛰️ Simulación de Telemetría Dron (IoT):** Módulo de monitoreo en tiempo real con datos de temperatura térmica, batería y coordenadas GPS.
-* **🤖 Algoritmo de Predicción IA:** Evaluación automatizada basada en condiciones meteorológicas (regla de los 30) para alertar sobre riesgos de ignición en las siguientes 24 horas.
-* **📞 Marcación Rápida de Emergencia:** Acceso directo e integrado con servicios de respuesta rápida (112).
+* **🗺️ Visor de Mapa de Calor Interactivo:** Generado con Leaflet.js y OpenStreetMap para identificar puntos de calor y nivel de riesgo por Comunidades Autónomas o provincias o pueblos.
+* **📊 Análisis Histórico Comparativo:** Selección de datos por año o meses (por ejemplo: 2024, 2025, 2026) para detectar recurrencias de incendios y planificar campañas preventivas.
+* **🛰️ Patrullaje con Drones (Simulación IoT):** Monitorización de telemetría en tiempo real con datos de temperatura térmica, batería, coordenadas GPS y detección temprana en puntos críticos.
+* **🤖 Algoritmo de Predicción IA:** Evaluación automatizada basada en condiciones meteorológicas (regla de los 30) para alertar sobre riesgos de ignición lo mas antes posible.
+* **📞 Marcación Rápida de Emergencia:** Acceso directo e integrado con servicios de respuesta rápida (por ejemplo: 112).
 
 ---
 
@@ -23,9 +26,9 @@ Plataforma de visualización, análisis histórico y prevención temprana de inc
 
 * **Frontend:** Astro (Framework ultra ligero orientado a rendimiento)
 * **Estilos:** Tailwind CSS
-* **Mapas:** Leaflet.js
-* **Contenerización:** Docker + Nginx (Multi-stage build)
-* **Despliegue:** Dokploy / Cubephas Infraestructure
+* **Mapas:** Leaflet.js + OpenStreetMap
+* **Despliegue:** Vercel (CI/CD automático desde GitHub)
+* ***Soporte previo contenerizado:** Docker + Nginx (Multi-stage build)*
 
 ---
 
@@ -33,7 +36,7 @@ Plataforma de visualización, análisis histórico y prevención temprana de inc
 
 ```bash
 # 1. Clonar el repositorio
-git clone [https://github.com/TU_USUARIO/app_contra_incendios_forestales.git](https://github.com/TU_USUARIO/app_contra_incendios_forestales.git)
+git clone https://github.com/SamuFer/app_contra_incendios_forestales
 
 # 2. Entrar al directorio
 cd app_contra_incendios_forestales
@@ -43,3 +46,4 @@ npm install
 
 # 4. Iniciar servidor de desarrollo
 npm run dev
+```
